@@ -1,0 +1,4 @@
+interface:
+  display_name: "Orca 三人组"
+  short_description: "为同一项目配置总调度、规划师和代码优化师，建立三者的协作分工"
+  default_prompt: "请用 $orca-bot-trio 为当前 Orca 项目创建并配置三个协作 Bot。"
